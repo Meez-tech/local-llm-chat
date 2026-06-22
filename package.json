@@ -1,0 +1,30 @@
+{
+  "name": "local-llm-chat",
+  "version": "1.0.0",
+  "description": "A privacy-first, fully on-device AI chat. Runs a local GGUF model with llama.cpp via node-llama-cpp — no cloud, no API keys, nothing leaves your machine.",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [
+    "llama.cpp",
+    "ggml",
+    "gguf",
+    "local-llm",
+    "on-device-ai",
+    "privacy",
+    "node-llama-cpp",
+    "offline-ai"
+  ],
+  "author": "Ahmed Mohsen",
+  "license": "MIT",
+  "dependencies": {
+    "node-llama-cpp": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
